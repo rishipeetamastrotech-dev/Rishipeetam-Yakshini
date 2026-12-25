@@ -1,0 +1,10 @@
+{
+  "name": "rishipeetam-yakshini",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "test": "npm test --prefix mobile",
+    "apk": "powershell -ExecutionPolicy Bypass -File scripts/apk-build/build.ps1"
+  }
+}

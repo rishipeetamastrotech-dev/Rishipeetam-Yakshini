@@ -1,0 +1,13 @@
+# Signing secrets (back these up privately, never commit)
+keys/
+*.keystore
+!mobile/android/app/debug.keystore
+keystore.properties
+local.properties
+
+# Dependencies, caches and logs
+node_modules/
+.gradle/
+.cxx/
+.kotlin/
+*.log
